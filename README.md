@@ -19,29 +19,58 @@ My approach is straightforward: **strong statistical reasoning, practical engine
 ###
 <h2>💼 Featured Projects</h2>
 
+- **[Financial Conduct Risk Analyser](https://github.com/drnsmith/financial-conduct-risk-analyser)**
+
+  Two-layer conduct risk platform screening 64 NZX and ASX listed companies using Altman Z-score, Beneish M-score, and Piotroski F-score, combined with LLM-based document analysis extracting structured risk signals from FMA enforcement notices, RBNZ reports, and UNCTAD regulatory documents. Includes an explicit validity assessment layer distinguishing screening instruments from decision instruments — with a documented construct validity failure illustrating where standard financial risk scores mislead in the NZ/AU context.
+
+- **[Multi-Agent Risk Auditor](https://github.com/drnsmith/multiagent-risk-auditor)**
+
+  Six specialist agents running in parallel across uploaded financial and regulatory documents, extracting conduct, financial, regulatory, operational, political, and environmental risk signals with citation tracking and human escalation. Forms a complete pipeline with the Financial Conduct Risk Analyser: quantitative screening identifies candidates; the auditor provides the evidence base for regulatory judgement.
+
+- **[Financial Inclusion & Mobile Money Surge Forecasting](https://github.com/drnsmith/financial-inclusion-analytics)**
+
+  End-to-end predictive analytics system forecasting mobile money adoption surges across 178 countries (2024–2028) using XGBoost on World Bank Findex and WDI data. Cross-validated ROC-AUC 0.858 ± 0.017. Opportunity Matrix dashboard designed for development finance capital allocation decisions — translating model outputs into country-level intelligence for non-technical stakeholders.
+
+- **[Fraud Detection & Risk Scoring System](https://github.com/drnsmith/fraud-detection-system)**
+
+  Ensemble fraud detection system on 6.3M financial transactions combining XGBoost (ROC-AUC 0.9931) and Isolation Forest with SHAP-based explainability. Validated for robustness under severe distributional shift — testing whether model performance holds when the data environment changes adversarially.
+
+- **[SDG Progress Analytics Dashboard](https://github.com/drnsmith/sdg-analytics-dashboard)**
+
+  End-to-end SDG monitoring and forecasting platform covering 268 countries and 28 indicators (2000–2023), integrating five institutional data sources (World Bank WDI, WHO, V-Dem, IMF, Global Forest Watch) into a unified panel. Per-country Holt-Winters projections to 2030 with 95% prediction intervals, traffic-light scorecard across 13 SDG goals, and live deployment on Hugging Face Spaces.
+
+- **[Adaptive RL Policy Search for Histopathology Classification](https://github.com/drnsmith/rl-policy-histopathology)**
+
+  Reinforcement learning–guided augmentation policy search for breast cancer image classification using DenseNet201 on the BreakHis dataset. Demonstrates empirically that reward metric choice is a measurement validity problem: AUC-rewarded agents significantly outperform accuracy-rewarded agents on clinical recall. Corrects a systematic methodological flaw in published literature through patient-level stratified splitting.
+
 - **[Spectral Drug Verification](https://github.com/drnsmith/Spectral-Drug-Verification)**
-  
-  Built a verification workflow for comparing measured spectral signatures against reference compound libraries, with a focus on chemically similar classes, concentration differences, and classification reliability. A scientifically grounded project centred on signal quality, similarity structure, and decision confidence.
+
+  Verification workflow comparing measured spectral signatures against reference compound libraries, with focus on chemically similar classes, concentration differences, and classification reliability. Centred on signal quality, similarity structure, and decision confidence.
+
+- **[Histopathology AI for Breast Cancer Detection](https://github.com/drnsmith/Histopathology-AI-BreastCancer)**
+
+  Deep learning pipelines for breast cancer image classification using transfer learning, class-balancing strategies, and interpretability methods. Explores not just model performance but the practical challenges of medical image analysis in imbalanced settings.
+
+- **[Air Quality Forecasting (PM10)](https://github.com/drnsmith/Pollution-Prediction-Auckland)**
+
+  Forecasting models for PM10 pollution in Auckland using regression and neural network approaches including LSTM. Focused on temporal modelling, feature design, and comparing methods for environmentally meaningful prediction.
+
+- **[Big Data Sentiment Analysis of NASDAQ Companies](https://github.com/drnsmith/sentiment-analysis-NASDAQ-companies-Tweets)**
+
+  Analysed more than 4 million tweets about NASDAQ-listed firms using Hadoop, MapReduce, Hive, and NLP techniques. Combines large-scale text processing with sentiment analysis to study public opinion in financial contexts.
+
+- **[Customer Churn Prediction & Retention Analytics](https://github.com/drnsmith/ChurnAnalysis)**
+
+  End-to-end churn modelling pipeline using XGBoost and SHAP with an interactive analytics layer for interpreting risk drivers and supporting retention decisions.
+
+- **[Analytics Data Warehouse & ETL Design](https://github.com/drnsmith/warehouse-management-system)**
+
+  Structured analytics warehouse with ETL workflows and dimensional modelling principles to support reporting and downstream analysis.
 
 - **[Histopathology AI for Breast Cancer Detection](https://github.com/drnsmith/Histopathology-AI-BreastCancer)**
   
   Developed deep learning pipelines for breast cancer image classification using transfer learning, class-balancing strategies, and interpretability methods. This work explores not just model performance, but the practical challenges of medical image analysis in imbalanced settings.
 
-- **[Air Quality Forecasting (PM10)](https://github.com/drnsmith/Pollution-Prediction-Auckland)**
-  
-  Built forecasting models for PM10 pollution using regression and neural network approaches, including LSTM-based experiments. Focused on temporal modelling, feature design, and comparing methods for environmentally meaningful prediction.
-
-- **[Big Data Sentiment Analysis of NASDAQ Companies](https://github.com/drnsmith/sentiment-analysis-NASDAQ-companies-Tweets)**
-  
-  Analysed more than 4 million tweets about NASDAQ-listed firms using Hadoop, MapReduce, Hive, and NLP techniques. The project combines large-scale text processing with sentiment analysis to study public opinion in financial contexts.
-
-- **[Customer Churn Prediction & Retention Analytics](https://github.com/drnsmith/ChurnAnalysis)**
-  
-  Built an end-to-end churn modelling pipeline using XGBoost and SHAP, with an interactive analytics layer for interpreting risk drivers and supporting retention decisions. Designed to connect predictive modelling with usable business insight.
-
-- **[Analytics Data Warehouse & ETL Design](https://github.com/drnsmith/warehouse-management-system)**
-  
-  Designed a structured analytics warehouse with ETL workflows and dimensional modelling principles to support reporting and downstream analysis. This project reflects the data engineering side of data science: clean inputs, reliable structure, and usable outputs.
 
 ###
 
