@@ -1,20 +1,31 @@
-### Hi 👋, I'm Natasha — a Quantitative Data Scientist working at the intersection of statistical modelling, machine learning, and complex systems.
+### Hi 👋, I'm Natasha (or Natalya if we're being formal 😊) — a Research Scientist specialising in international business, AI and decision-making.
 
-My background spans business and economics, econometrics, risk analysis, and computer science. I started in business economics, moved into statistical modelling and uncertainty analysis during my PhD, and later added computer science to strengthen my engineering foundations.  
+I study how human and AI decision-makers form beliefs and act under different information structures and incentives, and how their interactions shape market and institutional outcomes.
 
-I now build applied data and AI systems across the full workflow: **data pipelines → modelling → evaluation → deployment**.
+My background spans international business, institutional economics, econometrics and computer science. I hold a PhD in Business Economics and an MSc in Computer Science.
 
-I’m especially drawn to messy, high-stakes problems where the data is imperfect, the signal is partial, and the cost of getting it wrong is not trivial. That includes work in areas such as healthcare, risk, forecasting, trust, and decision support.
+### Research interests
 
-**My work typically focuses on:**
-- statistical modelling, inference, and uncertainty analysis  
-- machine learning across structured, unstructured, image, and time-series data  
-- NLP and LLM-based systems where retrieval, evaluation, and reliability matter  
-- data pipelines, analytics engineering, and reproducible workflows in Python and SQL  
-- explainability, diagnostics, and decision support for real-world use  
+- International business strategy and institutional environments
+- Decision-making under uncertainty
+- AI as a decision-maker and information intermediary
+- Institutional dynamics, corruption and institutional persistence
+- Measurement, construct validity and model evaluation
 
-My approach is straightforward: **strong statistical reasoning, practical engineering, and clear communication.**
+### Computational methods and technical capabilities
 
+- Computational simulation and agent-based modelling
+- Controlled experiments with large language models
+- Econometrics, statistical inference and uncertainty analysis
+- Machine learning, deep learning and natural language processing
+- Data engineering and reproducible analytical workflows
+- Model evaluation, sensitivity analysis and robustness testing
+
+### Research and teaching resources
+
+My repositories include computational research projects, analytical tools, reproducible workflows and interactive learning resources designed to support evidence-based decision-making.
+
+My approach combines disciplinary knowledge, rigorous statistical reasoning and practical software engineering, with particular attention to **measurement validity, transparency and reproducibility**.
 
 ###
 <h2>💼 Featured Projects</h2>
